@@ -32,27 +32,20 @@ const translations = {
     "nav-home": "الرئيسية",
     "nav-contact": "تواصل معنا",
     "nav-offers": "العروض",
-    "nav-men": "رجالي",
-    "nav-women": "حريمي",
-    "nav-youth": "شبابي",
-    "nav-kids": "أطفالي",
+    "nav-men": "رجالي وشبابي",
     
-    "hero-h1": "أحدث صيحات",
-    "hero-name": "الموضة العصرية",
-    "hero-name2": "أناقة لا تُضاهى لجميع الأعمار",
-    "hero-p": "اكتشف تشكيلتنا الفريدة من الملابس العصرية بأجود الخامات وأفضل الأسعار.",
+    "hero-name": "براند علي",
+    "hero-name2": "للملابس الرجالي والشبابي",
+    "hero-h3": "أفضل تشكيلة ملابس رجالي وشبابي، جودة تستاهلها وسعر يريّحك.",
     "hero-btn1": "تسوق الآن",
     "hero-btn2": "معرفة العروض",
     "hero-btn3": "تواصل معنا",
     
     "contact-title": "تواصل معنا",
-    "contact-desc": "نحن هنا لمساعدتك! تواصل معنا عبر أي من القنوات التالية",
+    "contact-desc": "	الصفحات الرسمية الخاصة بنا — نتشرف بتواصلك معنا",
     "contact-address": "محافظة المنيا ، مصر",
     
-    "men-title": "👔 ملابس رجالي",
-    "women-title": "👗 ملابس حريمي",
-    "youth-title": "👕 ملابس شبابي",
-    "kids-title": "🧸 ملابس أطفالي",
+    "men-title": "👔 ملابس رجالي وشبابي",
     
     "product-men-1": "سويتر بني بسحاب",
     "product-men-2": "بلوزة بولو مخططة",
@@ -60,27 +53,6 @@ const translations = {
     "product-men-4": "قميص كحلي كاجوال",
     "product-men-5": "قميص جينز أزرق",
     "product-men-6": "تيشيرت بولو بني",
-    
-    "product-women-1": "طقم رياضي بني",
-    "product-women-2": "فستان أخضر طويل",
-    "product-women-3": "بليزر بيج كلاسيك",
-    "product-women-4": "سويتر أحمر شتوي",
-    "product-women-5": "كارديجان أزرق أنيق",
-    "product-women-6": "بلوزة بني كاجوال",
-    
-    "product-youth-1": "طقم رياضي كاجوال",
-    "product-youth-2": "	قميص كحلي وبنطلون بيج",
-    "product-youth-3": "سويتر بني بياقة قميص",
-    "product-youth-4": "هودي كاجوال",
-    "product-youth-5": "جاكيت بني كاجوال",
-    "product-youth-6": "قميص مخملي كوردروي",
-    
-    "product-kids-1": "أوفرول دب بني",
-    "product-kids-2": "سالوبيت دب شتوي",
-    "product-kids-3": "جاكيت أزرق مبطن",
-    "product-kids-4": "سويتر ثعلب كاجوال",
-    "product-kids-5": "	سويتر رجل الثلج",
-    "product-kids-6": "سويتر غزال أحمر",
 
     "offers-title": "🔥 العروض المتاحة",
     "offer-badge-1": "خصم 50%",
@@ -102,27 +74,20 @@ const translations = {
     "nav-home": "Home",
     "nav-contact": "Contact Us",
     "nav-offers": "Offers",
-    "nav-men": "Men",
-    "nav-women": "Women",
-    "nav-youth": "Youth",
-    "nav-kids": "Kids",
+    "nav-men": "Men and Youth",
     
-    "hero-h1": "Latest Trends in",
-    "hero-name": "Modern Fashion",
-    "hero-name2": "Unmatched Elegance for All Ages",
-    "hero-p": "Discover our unique collection of modern clothing with premium quality and best prices.",
+    "hero-name": "Brand Ali",
+    "hero-name2": "Men & Youth Wear",
+    "hero-h3": "The best men's & youth collection — quality you deserve, prices you'll love.",
     "hero-btn1": "Shop Now",
     "hero-btn2": "Show Offers",
     "hero-btn3": "Contact Us",
     
     "contact-title": "Contact Us",
-    "contact-desc": "We are here to help! Reach us through any of the following channels",
+    "contact-desc": "	Our official pages — we're honored to hear from you",
     "contact-address": "Minya , Egypt",
     
-    "men-title": "👔 Men's Clothing",
-    "women-title": "👗 Women's Clothing",
-    "youth-title": "👕 Youth Clothing",
-    "kids-title": "🧸 Kids Clothing",
+    "men-title": "👔 Men and Youth's Clothing",
     
     "offers-title": "🔥 Available Offers",
     "offer-badge-1": "50% OFF",
@@ -142,27 +107,6 @@ const translations = {
     "product-men-4": "Navy Casual Shirt",
     "product-men-5": "Blue Denim Shirt",
     "product-men-6": "Brown Polo Shirt",
-    
-    "product-women-1": "Brown Lounge Set",
-    "product-women-2": "Long Green Dress",
-    "product-women-3": "Classic Beige Blazer",
-    "product-women-4": "Red Winter Sweater",
-    "product-women-5": "Elegant Blue Cardigan",
-    "product-women-6": "Brown Casual Blouse",
-    
-    "product-youth-1": "Casual Tracksuit Set",
-    "product-youth-2": "Navy Shirt & Beige Pants",
-    "product-youth-3": "Brown Sweater with Collar",
-    "product-youth-4": "Sports Polo Shirt",
-    "product-youth-5": "Brown Casual Jacket",
-    "product-youth-6": "Corduroy Shirt Jacket",
-    
-    "product-kids-1": "Brown Bear Overalls",
-    "product-kids-2": "Fuzzy Bear Snowsuit",
-    "product-kids-3": "Blue Puffer Jacket",
-    "product-kids-4": "Fox Casual Sweater",
-    "product-kids-5": "Snowman Winter Sweater",
-    "product-kids-6": "Red Reindeer Sweater",
     
     footer: "© 2026 Zeyad Ayman. All rights reserved."
   }
@@ -209,4 +153,11 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   link.addEventListener('click', () => {
     document.querySelector('.nav-links').classList.remove('active');
   });
+});
+
+
+// PRODUCT IMAGES: blurred background from the same image
+document.querySelectorAll(".product-image").forEach(box => {
+  const img = box.querySelector("img");
+  if (img) box.style.setProperty("--bg", `url("${img.getAttribute("src")}")`);
 });
